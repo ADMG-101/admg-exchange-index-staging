@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "serial": 31,
-  "generatedAt": "2026-12-04T05:12:08Z",
-  "expiresAt": "2026-12-18T05:12:08Z",
+  "serial": 32,
+  "generatedAt": "2026-12-04T19:42:05Z",
+  "expiresAt": "2026-12-18T19:42:05Z",
   "ledgerHead": "8f063d5749b548c91b2673732cd029f103f9084c",
   "policy": "policy-1",
   "featured": [],
@@ -76,6 +76,9 @@
             }
           ]
         }
+      },
+      "stats": {
+        "downloads": 0
       },
       "detail": "projects/admg-101.exchange-test-mod.json"
     }
