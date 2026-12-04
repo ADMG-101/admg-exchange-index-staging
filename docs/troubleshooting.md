@@ -28,8 +28,7 @@ version instead.
 ## Mods with code
 
 The package needs a build-provenance attestation from this repository's release workflow; a DLL built elsewhere and
-committed is not accepted. Set the repository variables `ADMG_SDK_KIT_URL` and `ADMG_SDK_KIT_SHA256` so the workflow
-can build against the SDK reference kit.
+committed is not accepted.
 
 ## Held for review
 
