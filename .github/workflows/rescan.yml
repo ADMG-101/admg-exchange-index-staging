@@ -17,8 +17,8 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  TOOLS_URL: https://github.com/ADMG-101/admg-exchange-index-staging/releases/download/tools-v0.8.0/admg-exchange-tools-0.8.0.zip
-  TOOLS_SHA256: b9f679bd158166a836d2b58507919f4178932dcf3d9279fd97440e3647b8058e
+  TOOLS_URL: https://github.com/ADMG-101/admg-exchange-index-staging/releases/download/tools-v0.9.0/admg-exchange-tools-0.9.0.zip
+  TOOLS_SHA256: 59f76d62a730530baa5c9b83bc6c2cd77dab206655a35f04a41a86e115cc0e55
   CLAMAV_IMAGE: docker.io/clamav/clamav:1.5
 
 jobs:

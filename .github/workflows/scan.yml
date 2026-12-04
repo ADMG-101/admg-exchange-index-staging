@@ -15,8 +15,8 @@ on:
 permissions: {}
 
 env:
-  TOOLS_URL: https://github.com/ADMG-101/admg-exchange-index-staging/releases/download/tools-v0.8.0/admg-exchange-tools-0.8.0.zip
-  TOOLS_SHA256: b9f679bd158166a836d2b58507919f4178932dcf3d9279fd97440e3647b8058e
+  TOOLS_URL: https://github.com/ADMG-101/admg-exchange-index-staging/releases/download/tools-v0.9.0/admg-exchange-tools-0.9.0.zip
+  TOOLS_SHA256: 59f76d62a730530baa5c9b83bc6c2cd77dab206655a35f04a41a86e115cc0e55
   DOTNET_IMAGE: mcr.microsoft.com/dotnet/runtime@sha256:939555726cae4c916d212323ac3c0792996dcac2614f00e82cc40fcf059e1af3
   # ClamAV's official image for the 1.5 series, rebuilt upstream with current signatures; deliberately not pinned by
   # digest, so the signatures stay fresh. The report records the exact scanner and database version.

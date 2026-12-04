@@ -20,8 +20,8 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  TOOLS_URL: https://github.com/ADMG-101/admg-exchange-index-staging/releases/download/tools-v0.8.0/admg-exchange-tools-0.8.0.zip
-  TOOLS_SHA256: b9f679bd158166a836d2b58507919f4178932dcf3d9279fd97440e3647b8058e
+  TOOLS_URL: https://github.com/ADMG-101/admg-exchange-index-staging/releases/download/tools-v0.9.0/admg-exchange-tools-0.9.0.zip
+  TOOLS_SHA256: 59f76d62a730530baa5c9b83bc6c2cd77dab206655a35f04a41a86e115cc0e55
   LEDGER_REPOSITORY: ADMG-101/admg-exchange-ledger-staging
 
 jobs:
@@ -70,6 +70,24 @@ jobs:
         run: |
           if git fetch --quiet https://github.com/${{ github.repository }} state 2>/dev/null && git show FETCH_HEAD:extras.json > ../extras.json 2>/dev/null; then
             echo "EXTRAS=--extras extras.json" >> "$GITHUB_ENV"
+          fi
+
+      # Download counts are the Exchange's own install counts (signed-in players' launcher installs), read from the
+      # account server with its http_key. GitHub's release-asset counts are never used: they include the Exchange's own
+      # scans, health runs and rescans. Without the server or its key, the previous counts carry forward.
+      - name: Add the Exchange's install counts (optional; carried forward when unavailable)
+        env:
+          ACCOUNT_SERVER_URL: ${{ vars.ACCOUNT_SERVER_URL }}
+          ACCOUNT_SERVER_HTTP_KEY: ${{ secrets.ACCOUNT_SERVER_HTTP_KEY }}
+        run: |
+          if [ -z "$ACCOUNT_SERVER_URL" ] || [ -z "$ACCOUNT_SERVER_HTTP_KEY" ]; then
+            echo "No account server configured; download counts carry forward."; exit 0
+          fi
+          if dotnet tools/admg-exchange.dll install-counts --server "$ACCOUNT_SERVER_URL" --key-env ACCOUNT_SERVER_HTTP_KEY \
+               --channel staging --extras extras.json; then
+            echo "EXTRAS=--extras extras.json" >> "$GITHUB_ENV"
+          else
+            echo "Install counts unavailable; download counts carry forward."
           fi
 
       - name: Build, verify and stage the index (atomic; nothing changes on failure)
