@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "serial": 41,
-  "generatedAt": "2026-12-13T18:04:41Z",
-  "expiresAt": "2026-12-27T18:04:41Z",
+  "serial": 42,
+  "generatedAt": "2026-12-13T18:07:27Z",
+  "expiresAt": "2026-12-27T18:07:27Z",
   "ledgerHead": "424ab4685fc119be6676b9e6c1b2458560c5bd30",
   "policy": "policy-1",
   "featured": [],
