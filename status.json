@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-13T08:09:25Z",
+  "checkedAt": "2026-12-13T18:00:52Z",
   "repositories": [
     {
       "repoNodeId": "R_kgDOVmm19Q",
@@ -8,6 +8,34 @@
       "installationId": 179713738,
       "state": "registered",
       "projectId": "admg-101.exchange-test-mod",
+      "type": "mod",
+      "reasons": []
+    },
+    {
+      "repoNodeId": "R_kgDOWSBn8g",
+      "repository": "ADMG-101/server-cluster-test",
+      "installationId": 179713738,
+      "state": "pending-registration",
+      "projectId": "admg-101.server-cluster-test",
+      "type": "server-listing",
+      "reasons": []
+    },
+    {
+      "repoNodeId": "R_kgDOWSBnmA",
+      "repository": "ADMG-101/server-emerald-1",
+      "installationId": 179713738,
+      "state": "pending-registration",
+      "projectId": "admg-101.server-emerald-1",
+      "type": "server-listing",
+      "reasons": []
+    },
+    {
+      "repoNodeId": "R_kgDOWSBofg",
+      "repository": "ADMG-101/server-devtools-1",
+      "installationId": 179713738,
+      "state": "pending-registration",
+      "projectId": "admg-101.server-devtools-1",
+      "type": "server-listing",
       "reasons": []
     }
   ],
@@ -36,5 +64,6 @@
         "Sent for inspection; a moderator reviews the result."
       ]
     }
-  ]
+  ],
+  "listings": []
 }
