@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "serial": 40,
-  "generatedAt": "2026-12-12T19:38:11Z",
-  "expiresAt": "2026-12-26T19:38:11Z",
-  "ledgerHead": "8f063d5749b548c91b2673732cd029f103f9084c",
+  "serial": 41,
+  "generatedAt": "2026-12-13T18:04:41Z",
+  "expiresAt": "2026-12-27T18:04:41Z",
+  "ledgerHead": "424ab4685fc119be6676b9e6c1b2458560c5bd30",
   "policy": "policy-1",
   "featured": [],
   "projects": [
@@ -81,6 +81,86 @@
         "downloads": 0
       },
       "detail": "projects/admg-101.exchange-test-mod.json"
+    }
+  ],
+  "listings": [
+    {
+      "id": "admg-101.server-cluster-test",
+      "title": "Hoenn and Kanto cluster test",
+      "summary": "Two Emerald Expansion servers sharing one save store, for testing travel between servers. Saves here are for testing only.",
+      "region": "US Central",
+      "game": "emerald-expansion",
+      "wiki": false,
+      "publisher": {
+        "owner": "ADMG-101",
+        "repo": "server-cluster-test",
+        "repoNodeId": "R_kgDOWSBn8g"
+      },
+      "official": true,
+      "approvedAt": "2026-12-13T18:03:25Z",
+      "approval": "01M9R95SPWGMYR84GR5GBZCKDH",
+      "descriptorSha256": "8fed70aa0c08db67291f37fe397bd878e1ec1711154070c6cb70bb4b5b4a1225",
+      "commit": "53ea29b39766e88321d0cfdcf7c64c962b40843d",
+      "servers": [
+        {
+          "id": "hoenn-1",
+          "name": "Hoenn",
+          "keySha256": "aacdaaf4fbdcc743579296adc99e5d40bf54539f335746a4e464795b3ae0f366"
+        },
+        {
+          "id": "kanto-1",
+          "name": "Kanto",
+          "keySha256": "bdb76690179c19361d9fd8fc2827de91eeda8f2210ddc09f705202767a194139"
+        }
+      ]
+    },
+    {
+      "id": "admg-101.server-devtools-1",
+      "title": "Developer Tools test",
+      "summary": "Emerald Expansion build 46 with the Developer Tools mod: debug menus, sprite visualizer and quickstart. Saves here are for testing only.",
+      "region": "US Central",
+      "game": "emerald-expansion",
+      "wiki": false,
+      "publisher": {
+        "owner": "ADMG-101",
+        "repo": "server-devtools-1",
+        "repoNodeId": "R_kgDOWSBofg"
+      },
+      "official": true,
+      "approvedAt": "2026-12-13T18:03:30Z",
+      "approval": "01M9R95Z6K4N56MSY23ZGBHAJK",
+      "descriptorSha256": "7252d010b158ea5946fbcbe988ec7a76e2410269b23e904eb5b9e459b299cbe2",
+      "commit": "7b963be0516f9a9cdb55936bb3e8c5ffc3eb1e5d",
+      "servers": [
+        {
+          "id": "devtools-1",
+          "keySha256": "579eef83cec9d316b7507d7488825877eaf77302d5db90fbc329af8d23fa43b5"
+        }
+      ]
+    },
+    {
+      "id": "admg-101.server-emerald-1",
+      "title": "ADMG Community Server",
+      "summary": "ADMG-101's own Emerald Expansion server.",
+      "region": "US Central",
+      "game": "emerald-expansion",
+      "wiki": false,
+      "publisher": {
+        "owner": "ADMG-101",
+        "repo": "server-emerald-1",
+        "repoNodeId": "R_kgDOWSBnmA"
+      },
+      "official": true,
+      "approvedAt": "2026-12-13T18:03:20Z",
+      "approval": "01M9R95MKM9PA63C1RABYTAV3R",
+      "descriptorSha256": "bbcf8e3d83506485fd30c59447cf67f2e6e630ef3ff2c4c64c63422d9de54bba",
+      "commit": "78e02aa7f1ece9ec734cb2ce907862dfc6688ae2",
+      "servers": [
+        {
+          "id": "emerald-1",
+          "keySha256": "ffa58a9bf2e3caa835e166d74f6c0407978e94b81e9231cc0ac37996f8996e22"
+        }
+      ]
     }
   ],
   "revocations": []
