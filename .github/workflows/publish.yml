@@ -20,8 +20,8 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  TOOLS_URL: https://github.com/ADMG-101/admg-exchange-index-staging/releases/download/tools-v0.9.0/admg-exchange-tools-0.9.0.zip
-  TOOLS_SHA256: 59f76d62a730530baa5c9b83bc6c2cd77dab206655a35f04a41a86e115cc0e55
+  TOOLS_URL: https://github.com/ADMG-101/admg-exchange-index-staging/releases/download/tools-v0.10.0/admg-exchange-tools-0.10.0.zip
+  TOOLS_SHA256: 02e10c29a0f6481ffdcf5eb26c9cacfad7c1e4640e17aa7e59528cd262ea020e
   LEDGER_REPOSITORY: ADMG-101/admg-exchange-ledger-staging
 
 jobs:
@@ -110,17 +110,18 @@ jobs:
       - name: Verify the result as the launcher will
         run: dotnet tools/admg-exchange.dll verify-index --dir site/index/v1 --root-public index/config/root.pub
 
-      # Tell Nakama the approved game-server listings from the built index so only approved servers can register.
+      # Tell Nakama the approved game-server listings from the built index so only approved servers can register. It is
+      # the same account server as the install counts, called with the same http_key.
       - name: Update Nakama's server registrations (optional; retried at the next run when unavailable)
         env:
-          SERVER_REGISTRATIONS_URL: ${{ vars.SERVER_REGISTRATIONS_URL }}
-          SERVER_REGISTRATIONS_HTTP_KEY: ${{ secrets.SERVER_REGISTRATIONS_HTTP_KEY }}
+          ACCOUNT_SERVER_URL: ${{ vars.ACCOUNT_SERVER_URL }}
+          ACCOUNT_SERVER_HTTP_KEY: ${{ secrets.ACCOUNT_SERVER_HTTP_KEY }}
         run: |
-          if [ -z "$SERVER_REGISTRATIONS_URL" ] || [ -z "$SERVER_REGISTRATIONS_HTTP_KEY" ]; then
-            echo "No server registrations configured."; exit 0
+          if [ -z "$ACCOUNT_SERVER_URL" ] || [ -z "$ACCOUNT_SERVER_HTTP_KEY" ]; then
+            echo "No account server configured; server registrations not sent."; exit 0
           fi
-          if ! dotnet tools/admg-exchange.dll server-registrations --server "$SERVER_REGISTRATIONS_URL" --key-env SERVER_REGISTRATIONS_HTTP_KEY \
-               --index site/index/v1/index.json; then
+          if ! dotnet tools/admg-exchange.dll server-registrations --server "$ACCOUNT_SERVER_URL" --key-env ACCOUNT_SERVER_HTTP_KEY \
+               --index site/index/v1/index.json --root-public index/config/root.pub; then
             echo "Server registrations unavailable; will be retried at the next run."
           fi
 
