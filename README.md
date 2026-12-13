@@ -14,8 +14,9 @@ launcher's Creator Hub guides you through the same steps. Discovery registers th
 release; every release is published only after a human moderator approves its exact package. Projects need a public
 repository; no license is required.
 
-Publisher guide: [publishing](docs/publishing.md), [the GitHub App](docs/github-app.md),
-[troubleshooting](docs/troubleshooting.md), [updating](docs/updating.md), [appeals](docs/appeals.md).
+Publisher guide: [publishing](docs/publishing.md), [listing a server](docs/listing-a-server.md),
+[the GitHub App](docs/github-app.md), [troubleshooting](docs/troubleshooting.md), [updating](docs/updating.md),
+[appeals](docs/appeals.md).
 
 | Path | What it is |
 |---|---|

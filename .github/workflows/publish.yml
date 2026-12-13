@@ -110,6 +110,20 @@ jobs:
       - name: Verify the result as the launcher will
         run: dotnet tools/admg-exchange.dll verify-index --dir site/index/v1 --root-public index/config/root.pub
 
+      # Tell Nakama the approved game-server listings from the built index so only approved servers can register.
+      - name: Update Nakama's server registrations (optional; retried at the next run when unavailable)
+        env:
+          SERVER_REGISTRATIONS_URL: ${{ vars.SERVER_REGISTRATIONS_URL }}
+          SERVER_REGISTRATIONS_HTTP_KEY: ${{ secrets.SERVER_REGISTRATIONS_HTTP_KEY }}
+        run: |
+          if [ -z "$SERVER_REGISTRATIONS_URL" ] || [ -z "$SERVER_REGISTRATIONS_HTTP_KEY" ]; then
+            echo "No server registrations configured."; exit 0
+          fi
+          if ! dotnet tools/admg-exchange.dll server-registrations --server "$SERVER_REGISTRATIONS_URL" --key-env SERVER_REGISTRATIONS_HTTP_KEY \
+               --index site/index/v1/index.json; then
+            echo "Server registrations unavailable; will be retried at the next run."
+          fi
+
       # Rejections and quarantines in force, with their public reasons only, so publishers can see why a release was held
       # back (the Creator Hub reads it). Revocations are already in the signed index.
       - name: Write the public moderation decisions

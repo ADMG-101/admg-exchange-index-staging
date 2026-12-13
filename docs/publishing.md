@@ -6,8 +6,8 @@ You never upload files to Exchange and you never need a token.
 
 ## What Exchange accepts
 
-- **Mods** for games on ADMG-101, and **modpacks** that pin approved mods. ROM hacks and server software are not
-  Exchange categories.
+- **Mods** for games on ADMG-101, **modpacks** that pin approved mods, and **game-server listings**
+  ([listing-a-server.md](listing-a-server.md)). ROM hacks and server software are not Exchange categories.
 - From a **public GitHub repository**, with publicly inspectable source.
 - **Licensing is your choice.** Exchange requires no license. If you declare one in `project.license`, players see it.
 - Released as a **GitHub release** of a tagged commit:
