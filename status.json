@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-13T18:00:52Z",
+  "checkedAt": "2026-12-14T00:06:43Z",
   "repositories": [
     {
       "repoNodeId": "R_kgDOVmm19Q",
@@ -15,7 +15,7 @@
       "repoNodeId": "R_kgDOWSBn8g",
       "repository": "ADMG-101/server-cluster-test",
       "installationId": 179713738,
-      "state": "pending-registration",
+      "state": "registered",
       "projectId": "admg-101.server-cluster-test",
       "type": "server-listing",
       "reasons": []
@@ -24,7 +24,7 @@
       "repoNodeId": "R_kgDOWSBnmA",
       "repository": "ADMG-101/server-emerald-1",
       "installationId": 179713738,
-      "state": "pending-registration",
+      "state": "registered",
       "projectId": "admg-101.server-emerald-1",
       "type": "server-listing",
       "reasons": []
@@ -33,7 +33,7 @@
       "repoNodeId": "R_kgDOWSBofg",
       "repository": "ADMG-101/server-devtools-1",
       "installationId": 179713738,
-      "state": "pending-registration",
+      "state": "registered",
       "projectId": "admg-101.server-devtools-1",
       "type": "server-listing",
       "reasons": []
@@ -65,5 +65,40 @@
       ]
     }
   ],
-  "listings": []
+  "listings": [
+    {
+      "projectId": "admg-101.server-cluster-test",
+      "title": "Hoenn and Kanto cluster test",
+      "commit": "53ea29b39766e88321d0cfdcf7c64c962b40843d",
+      "descriptorSha256": "8fed70aa0c08db67291f37fe397bd878e1ec1711154070c6cb70bb4b5b4a1225",
+      "servers": [
+        "hoenn-1",
+        "kanto-1"
+      ],
+      "state": "pending-review",
+      "reasons": []
+    },
+    {
+      "projectId": "admg-101.server-emerald-1",
+      "title": "ADMG Community Server",
+      "commit": "78e02aa7f1ece9ec734cb2ce907862dfc6688ae2",
+      "descriptorSha256": "bbcf8e3d83506485fd30c59447cf67f2e6e630ef3ff2c4c64c63422d9de54bba",
+      "servers": [
+        "emerald-1"
+      ],
+      "state": "pending-review",
+      "reasons": []
+    },
+    {
+      "projectId": "admg-101.server-devtools-1",
+      "title": "Developer Tools test",
+      "commit": "7b963be0516f9a9cdb55936bb3e8c5ffc3eb1e5d",
+      "descriptorSha256": "7252d010b158ea5946fbcbe988ec7a76e2410269b23e904eb5b9e459b299cbe2",
+      "servers": [
+        "devtools-1"
+      ],
+      "state": "pending-review",
+      "reasons": []
+    }
+  ]
 }
