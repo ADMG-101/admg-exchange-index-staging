@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "serial": 51,
-  "generatedAt": "2026-12-21T11:47:31Z",
-  "expiresAt": "2027-01-04T11:47:31Z",
-  "ledgerHead": "424ab4685fc119be6676b9e6c1b2458560c5bd30",
+  "serial": 52,
+  "generatedAt": "2026-12-22T03:54:05Z",
+  "expiresAt": "2027-01-05T03:54:05Z",
+  "ledgerHead": "4d412939be2469dd1103e434b3c556b43c8881d4",
   "policy": "policy-1",
   "featured": [],
   "projects": [
@@ -117,7 +117,7 @@
     {
       "id": "admg-101.server-devtools-1",
       "title": "Developer Tools test",
-      "summary": "Emerald Expansion build 46 with the Developer Tools mod: debug menus, sprite visualizer and quickstart. Saves here are for testing only.",
+      "summary": "Emerald Expansion build 47 with the Developer Tools mod: debug menus, sprite visualizer and quickstart. Saves here are for testing only.",
       "region": "US Central",
       "game": "emerald-expansion",
       "wiki": false,
@@ -127,14 +127,14 @@
         "repoNodeId": "R_kgDOWSBofg"
       },
       "official": true,
-      "approvedAt": "2026-12-13T18:03:30Z",
-      "approval": "01M9R95Z6K4N56MSY23ZGBHAJK",
-      "descriptorSha256": "7252d010b158ea5946fbcbe988ec7a76e2410269b23e904eb5b9e459b299cbe2",
-      "commit": "7b963be0516f9a9cdb55936bb3e8c5ffc3eb1e5d",
+      "approvedAt": "2026-12-22T03:53:27Z",
+      "approval": "01MADY3Y7TCZXVMYHQV9251R7K",
+      "descriptorSha256": "cf4efdeed9c9e22166e5af547154621b883b2b1f9db3b14248ce3c5fc554a907",
+      "commit": "366a1066ed90b6acc0710729ed4a2441ac4522f4",
       "servers": [
         {
           "id": "devtools-1",
-          "keySha256": "579eef83cec9d316b7507d7488825877eaf77302d5db90fbc329af8d23fa43b5"
+          "keySha256": "5d21696b8456380981b63516fa9a35f2216e9f523e7eced069a4c497eb772912"
         }
       ]
     },
