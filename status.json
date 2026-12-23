@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-23T15:10:06Z",
+  "checkedAt": "2026-12-23T20:53:10Z",
   "repositories": [
     {
       "repoNodeId": "R_kgDOVmm19Q",
@@ -69,11 +69,12 @@
     {
       "projectId": "admg-101.server-cluster-test",
       "title": "Hoenn and Kanto cluster test",
-      "commit": "53ea29b39766e88321d0cfdcf7c64c962b40843d",
-      "descriptorSha256": "8fed70aa0c08db67291f37fe397bd878e1ec1711154070c6cb70bb4b5b4a1225",
+      "commit": "1d1943bc95e76d244c6ce85b2d5c6ad9349ce1c6",
+      "descriptorSha256": "464dff5ac8b4e0a474fb59192fb07c18e07416484ef0dd44df5250334c98c4fa",
       "servers": [
         "hoenn-1",
-        "kanto-1"
+        "kanto-1",
+        "kanto-local"
       ],
       "state": "pending-review",
       "reasons": []
@@ -92,10 +93,11 @@
     {
       "projectId": "admg-101.server-devtools-1",
       "title": "Developer Tools test",
-      "commit": "366a1066ed90b6acc0710729ed4a2441ac4522f4",
-      "descriptorSha256": "cf4efdeed9c9e22166e5af547154621b883b2b1f9db3b14248ce3c5fc554a907",
+      "commit": "11b52e42eb27450e72eed9e3456fe685854ee456",
+      "descriptorSha256": "02a7c82ac1501271dfa74386a89dc8d3dd34b21ec6a767cacd51af49a7b701cb",
       "servers": [
-        "devtools-1"
+        "devtools-1",
+        "devtools-kanto"
       ],
       "state": "pending-review",
       "reasons": []
