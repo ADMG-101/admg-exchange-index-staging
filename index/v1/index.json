@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "serial": 54,
-  "generatedAt": "2026-12-23T11:27:39Z",
-  "expiresAt": "2027-01-06T11:27:39Z",
-  "ledgerHead": "4d412939be2469dd1103e434b3c556b43c8881d4",
+  "serial": 55,
+  "generatedAt": "2026-12-23T16:40:47Z",
+  "expiresAt": "2027-01-06T16:40:47Z",
+  "ledgerHead": "d09d6a751da4f11c1711be993c15fe55880e990f",
   "policy": "policy-1",
   "featured": [],
   "projects": [
@@ -87,7 +87,7 @@
     {
       "id": "admg-101.server-cluster-test",
       "title": "Hoenn and Kanto cluster test",
-      "summary": "Two Emerald Expansion servers sharing one save store, for testing travel between servers. Saves here are for testing only.",
+      "summary": "Emerald Expansion servers for Hoenn and Kanto that share one save store, for testing travel between servers. Saves here are for testing only.",
       "region": "US Central",
       "game": "emerald-expansion",
       "wiki": false,
@@ -97,10 +97,10 @@
         "repoNodeId": "R_kgDOWSBn8g"
       },
       "official": true,
-      "approvedAt": "2026-12-13T18:03:25Z",
-      "approval": "01M9R95SPWGMYR84GR5GBZCKDH",
-      "descriptorSha256": "8fed70aa0c08db67291f37fe397bd878e1ec1711154070c6cb70bb4b5b4a1225",
-      "commit": "53ea29b39766e88321d0cfdcf7c64c962b40843d",
+      "approvedAt": "2026-12-23T16:39:42Z",
+      "approval": "01MAHWBQ38TVXKP559H321WY0X",
+      "descriptorSha256": "464dff5ac8b4e0a474fb59192fb07c18e07416484ef0dd44df5250334c98c4fa",
+      "commit": "1d1943bc95e76d244c6ce85b2d5c6ad9349ce1c6",
       "servers": [
         {
           "id": "hoenn-1",
@@ -110,7 +110,12 @@
         {
           "id": "kanto-1",
           "name": "Kanto",
-          "keySha256": "bdb76690179c19361d9fd8fc2827de91eeda8f2210ddc09f705202767a194139"
+          "keySha256": "d667dbaa5104eb032cdede5d35763a3ce5c62c5c46b8aa42ab0ce54271b67a89"
+        },
+        {
+          "id": "kanto-local",
+          "name": "Kanto local test",
+          "keySha256": "ef2b3445a91b50c392437a3cda15b27acb4382928435ddb99725f4007546f5d6"
         }
       ]
     },
@@ -127,14 +132,19 @@
         "repoNodeId": "R_kgDOWSBofg"
       },
       "official": true,
-      "approvedAt": "2026-12-22T03:53:27Z",
-      "approval": "01MADY3Y7TCZXVMYHQV9251R7K",
-      "descriptorSha256": "cf4efdeed9c9e22166e5af547154621b883b2b1f9db3b14248ce3c5fc554a907",
-      "commit": "366a1066ed90b6acc0710729ed4a2441ac4522f4",
+      "approvedAt": "2026-12-23T16:39:57Z",
+      "approval": "01MAHWC51PFZJGMH98YS25SXFA",
+      "descriptorSha256": "02a7c82ac1501271dfa74386a89dc8d3dd34b21ec6a767cacd51af49a7b701cb",
+      "commit": "11b52e42eb27450e72eed9e3456fe685854ee456",
       "servers": [
         {
           "id": "devtools-1",
           "keySha256": "5d21696b8456380981b63516fa9a35f2216e9f523e7eced069a4c497eb772912"
+        },
+        {
+          "id": "devtools-kanto",
+          "name": "Developer Tools test: Kanto",
+          "keySha256": "874f5f7f200f90ec183f7938a84eb96479f9a4707f48e98636577ca5b24d0fdb"
         }
       ]
     },
