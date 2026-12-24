@@ -4,7 +4,7 @@
     {
       "keyId": "6866f721d0777264",
       "algorithm": "ES256",
-      "signature": "a5rcvehJH1LDzjYBqkSABA5Dj2noErZvi1QZFCxDCPeyMrIDXE6YiR/JLSTYEy+Uzg57ViaakPGz/Qe07C9Nbg=="
+      "signature": "Hjcc5x6SVg5lFe4akcZXUE8VEQcR4T4HkQwMMJp9EaO+p/jnlzVR4NRGOFIvGknWrNvvyeipWksb83suQ0eGLw=="
     }
   ]
 }
